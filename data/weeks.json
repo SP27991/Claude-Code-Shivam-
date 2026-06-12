@@ -1,0 +1,8 @@
+{
+  "stages": ["Applied", "Screened", "Interviewed", "Panel", "Offer", "Hired"],
+  "weeks": [
+    { "week": "2026-W18", "Applied": 220, "Screened": 88, "Interviewed": 40, "Panel": 28, "Offer": 9, "Hired": 6 },
+    { "week": "2026-W19", "Applied": 245, "Screened": 95, "Interviewed": 44, "Panel": 31, "Offer": 11, "Hired": 7 },
+    { "week": "2026-W20", "Applied": 210, "Screened": 80, "Interviewed": 38, "Panel": 21, "Offer": 8, "Hired": 5 }
+  ]
+}
